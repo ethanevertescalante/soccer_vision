@@ -1,4 +1,4 @@
-By Ethan Escalante And Boshra Alzindeni
+By Ethan Escalante And Boshra Alzindeni For CSC671/871
 
 **How To Run:** Run Jupyter Notebooks 01-04 sequentially
 
